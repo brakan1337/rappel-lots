@@ -8,9 +8,7 @@ Traçabilité et rappel de lots pour une cuisine centrale qui fabrique des plats
 
 ![Fiche d'un lot de poulet signalé](docs/fiche-lot.jpg)
 
-## Le brief
-
-> Ce projet est un cas d'étude. L'entreprise, ses fournisseurs et ses clients sont fictifs ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Une cuisine centrale des Landes reçoit ses matières premières de six fournisseurs, prépare des sauces et des fonds, puis des plats livrés à des cantines, des supérettes et des traiteurs.
 
